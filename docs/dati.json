@@ -1,2218 +1,10 @@
 {
- "aggiornato": "2026-11-29 15:28",
+ "aggiornato": "2026-11-30 18:11",
  "stagione": "2026/27",
  "note": [
   "Expected goals (Understat) non disponibili in questo aggiornamento: modello un po' meno preciso."
  ],
  "partite": [
-  {
-   "data": "2026-11-29",
-   "ora": "12:30",
-   "casa": "Udinese",
-   "trasf": "Fiorentina",
-   "valori_usati": true,
-   "gol_attesi": 2.92,
-   "mercati": {
-    "1X2": [
-     {
-      "esito": "1",
-      "p": 0.2822,
-      "quota_giusta": 3.54,
-      "quota_book": 3.1,
-      "valore": -0.125
-     },
-     {
-      "esito": "X",
-      "p": 0.2894,
-      "quota_giusta": 3.46,
-      "quota_book": 3.5,
-      "valore": 0.013
-     },
-     {
-      "esito": "2",
-      "p": 0.4284,
-      "quota_giusta": 2.33,
-      "quota_book": 2.25,
-      "valore": -0.036
-     }
-    ],
-    "Doppia chance": [
-     {
-      "esito": "1X",
-      "p": 0.5716,
-      "quota_giusta": 1.75,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "X2",
-      "p": 0.7178,
-      "quota_giusta": 1.39,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "12",
-      "p": 0.7106,
-      "quota_giusta": 1.41,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Under/Over": [
-     {
-      "esito": "Under 0.5",
-      "p": 0.0647,
-      "quota_giusta": 15.45,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "Over 0.5",
-      "p": 0.9353,
-      "quota_giusta": 1.07,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "Under 1.5",
-      "p": 0.2011,
-      "quota_giusta": 4.97,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "Over 1.5",
-      "p": 0.7989,
-      "quota_giusta": 1.25,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "Under 2.5",
-      "p": 0.4419,
-      "quota_giusta": 2.26,
-      "quota_book": 2.1,
-      "valore": -0.072
-     },
-     {
-      "esito": "Over 2.5",
-      "p": 0.5581,
-      "quota_giusta": 1.79,
-      "quota_book": 1.73,
-      "valore": -0.034
-     },
-     {
-      "esito": "Under 3.5",
-      "p": 0.6657,
-      "quota_giusta": 1.5,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "Over 3.5",
-      "p": 0.3343,
-      "quota_giusta": 2.99,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "Under 4.5",
-      "p": 0.8289,
-      "quota_giusta": 1.21,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "Over 4.5",
-      "p": 0.1711,
-      "quota_giusta": 5.84,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Goal/No Goal": [
-     {
-      "esito": "Goal",
-      "p": 0.5929,
-      "quota_giusta": 1.69,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "No Goal",
-      "p": 0.4071,
-      "quota_giusta": 2.46,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Multigol": [
-     {
-      "esito": "1-2",
-      "p": 0.3772,
-      "quota_giusta": 2.65,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "1-3",
-      "p": 0.6009,
-      "quota_giusta": 1.66,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "1-4",
-      "p": 0.7642,
-      "quota_giusta": 1.31,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "1-5",
-      "p": 0.8594,
-      "quota_giusta": 1.16,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2-3",
-      "p": 0.4646,
-      "quota_giusta": 2.15,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2-4",
-      "p": 0.6278,
-      "quota_giusta": 1.59,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2-5",
-      "p": 0.723,
-      "quota_giusta": 1.38,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "3-4",
-      "p": 0.387,
-      "quota_giusta": 2.58,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "3-5",
-      "p": 0.4823,
-      "quota_giusta": 2.07,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "4-6",
-      "p": 0.3048,
-      "quota_giusta": 3.28,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Somma gol": [
-     {
-      "esito": "0",
-      "p": 0.0647,
-      "quota_giusta": 15.45,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "1",
-      "p": 0.1364,
-      "quota_giusta": 7.33,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2",
-      "p": 0.2408,
-      "quota_giusta": 4.15,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "3",
-      "p": 0.2238,
-      "quota_giusta": 4.47,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "4",
-      "p": 0.1632,
-      "quota_giusta": 6.13,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "5",
-      "p": 0.0953,
-      "quota_giusta": 10.5,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "6+",
-      "p": 0.0758,
-      "quota_giusta": 13.18,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Handicap casa -2": [
-     {
-      "esito": "1",
-      "p": 0.0439,
-      "quota_giusta": 22.8,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "X",
-      "p": 0.0857,
-      "quota_giusta": 11.67,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2",
-      "p": 0.8704,
-      "quota_giusta": 1.15,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Handicap casa -1": [
-     {
-      "esito": "1",
-      "p": 0.1296,
-      "quota_giusta": 7.72,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "X",
-      "p": 0.1626,
-      "quota_giusta": 6.15,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2",
-      "p": 0.7079,
-      "quota_giusta": 1.41,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Handicap casa +1": [
-     {
-      "esito": "1",
-      "p": 0.5564,
-      "quota_giusta": 1.8,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "X",
-      "p": 0.2085,
-      "quota_giusta": 4.8,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2",
-      "p": 0.2351,
-      "quota_giusta": 4.25,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Handicap casa +2": [
-     {
-      "esito": "1",
-      "p": 0.7649,
-      "quota_giusta": 1.31,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "X",
-      "p": 0.1372,
-      "quota_giusta": 7.29,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2",
-      "p": 0.0978,
-      "quota_giusta": 10.22,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Risultato esatto": [
-     {
-      "esito": "1-1",
-      "p": 0.1241,
-      "quota_giusta": 8.06,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "1-2",
-      "p": 0.0925,
-      "quota_giusta": 10.82,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "0-1",
-      "p": 0.0774,
-      "quota_giusta": 12.92,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2-1",
-      "p": 0.0731,
-      "quota_giusta": 13.68,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "0-2",
-      "p": 0.0718,
-      "quota_giusta": 13.93,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "0-0",
-      "p": 0.0647,
-      "quota_giusta": 15.45,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2-2",
-      "p": 0.0595,
-      "quota_giusta": 16.79,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "1-0",
-      "p": 0.059,
-      "quota_giusta": 16.96,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "1-3",
-      "p": 0.0502,
-      "quota_giusta": 19.91,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2-0",
-      "p": 0.0448,
-      "quota_giusta": 22.3,
-      "quota_book": null,
-      "valore": null
-     }
-    ]
-   },
-   "analisi": {
-    "casa": {
-     "forma": "PNPPN",
-     "punti_5": 2,
-     "gf_5": 0.8,
-     "gs_5": 2.0,
-     "xf_5": null,
-     "xs_5": null,
-     "over_10": 6,
-     "goal_10": 6,
-     "porta_inviolata_10": 1,
-     "a_secco_10": 4,
-     "n_10": 10,
-     "luogo": "in casa",
-     "luogo_vnp": [
-      0,
-      1,
-      5
-     ],
-     "luogo_gf": 0.7,
-     "luogo_gs": 2.3,
-     "pos_attacco": 15,
-     "pos_difesa": 18,
-     "squadre": 20,
-     "forza": [],
-     "debole": [
-      "Difesa tra le più battute (18° su 20, 2,2 gol subiti a partita)",
-      "Momento negativo: 2 punti nelle ultime 5 (PNPPN)",
-      "Fatica in casa: 5 sconfitte su 6 quest'anno",
-      "A secco in 4 delle ultime 10"
-     ]
-    },
-    "trasf": {
-     "forma": "PNVNP",
-     "punti_5": 5,
-     "gf_5": 1.8,
-     "gs_5": 2.2,
-     "xf_5": null,
-     "xs_5": null,
-     "over_10": 9,
-     "goal_10": 9,
-     "porta_inviolata_10": 0,
-     "a_secco_10": 1,
-     "n_10": 10,
-     "luogo": "in trasferta",
-     "luogo_vnp": [
-      2,
-      0,
-      4
-     ],
-     "luogo_gf": 1.7,
-     "luogo_gs": 2.5,
-     "pos_attacco": 11,
-     "pos_difesa": 19,
-     "squadre": 20,
-     "forza": [],
-     "debole": [
-      "Difesa tra le più battute (19° su 20, 2,3 gol subiti a partita)",
-      "Fatica in trasferta: 4 sconfitte su 6 quest'anno"
-     ]
-    },
-    "chiavi": [
-     "Entrambe segnano spesso e subiscono spesso: Goal in 15 delle loro ultime 20 partite.",
-     "Over 2.5 in 15 delle loro ultime 20 partite.",
-     "Per il modello l'esito sui gol più probabile è Goal (59%)."
-    ]
-   },
-   "spiegazione": {
-    "frase": "Favorita per il modello: Fiorentina (43%), soprattutto per le quote dei bookmaker (42% di probabilità).",
-    "fattori": [
-     {
-      "fattore": "Quote dei bookmaker",
-      "peso": -0.832,
-      "quota": 0.908,
-      "verso": "Fiorentina"
-     },
-     {
-      "fattore": "Pi-ratings",
-      "peso": 0.054,
-      "quota": 0.059,
-      "verso": "Udinese"
-     },
-     {
-      "fattore": "Valore delle rose",
-      "peso": -0.03,
-      "quota": 0.033,
-      "verso": "Fiorentina"
-     }
-    ],
-    "dati": {
-     "book": [
-      0.3064,
-      0.2714,
-      0.4222
-     ],
-     "valore_casa": 159,
-     "valore_trasf": 353,
-     "diff_xg": null
-    }
-   },
-   "consiglio": {
-    "mercato": "Goal/No Goal",
-    "esito": "Goal",
-    "p": 0.593,
-    "quota_giusta": 1.69,
-    "quota_book": null,
-    "fiducia": "bassa",
-    "budget": 1.0,
-    "storico_fascia": {
-     "partite": 777,
-     "uscite": 0.615
-    }
-   },
-   "racconto": [
-    "Udinese arriva in difficoltà: 2 punti nelle ultime cinque (P-N-P-P-N); in casa quest'anno ha raccolto 0 vittorie, 1 pareggio e 5 sconfitte. Fiorentina arriva in un periodo altalenante: 5 punti nelle ultime cinque (P-N-V-N-P); in trasferta quest'anno ha raccolto 2 vittorie, 0 pareggi e 4 sconfitte.",
-    "Ci aspettiamo una partita dal punteggio incerto, che può prendere qualsiasi direzione. Il modello stima 1,3 gol attesi per Udinese e 1,6 per Fiorentina, un equilibrio che si riflette anche nel pronostico. Over 2.5 al 56%, entrambe a segno al 59%. Nelle loro ultime partite l'Over è uscito 15 volte su 20 e il Goal 15 su 20.",
-    "Sul segno il modello vede avanti Fiorentina (43%), con il pareggio al 29% e Udinese al 28%. A spingere verso Fiorentina sono soprattutto quote dei bookmaker.",
-    "Negli ultimi 5 precedenti in Serie A: 2 vittorie di Udinese, 1 pareggio, 2 di Fiorentina. I più recenti: Udinese–Fiorentina 2-3 (2025), Fiorentina–Udinese 5-1 (2025), Udinese–Fiorentina 3-0 (2026). I precedenti contano poco nel modello, ma danno il polso della sfida.",
-    "In sintesi: la giocata più solida è Goal (Goal/No Goal) al 59%, fiducia bassa, 1% del budget. Risultato esatto più probabile: 1-1 o 1-2."
-   ],
-   "giornata_key": "2026-48W"
-  },
-  {
-   "data": "2026-11-29",
-   "ora": "15:00",
-   "casa": "Sassuolo",
-   "trasf": "Napoli",
-   "valori_usati": true,
-   "gol_attesi": 3.2,
-   "mercati": {
-    "1X2": [
-     {
-      "esito": "1",
-      "p": 0.1874,
-      "quota_giusta": 5.34,
-      "quota_book": 4.75,
-      "valore": -0.11
-     },
-     {
-      "esito": "X",
-      "p": 0.2306,
-      "quota_giusta": 4.34,
-      "quota_book": 4.2,
-      "valore": -0.031
-     },
-     {
-      "esito": "2",
-      "p": 0.582,
-      "quota_giusta": 1.72,
-      "quota_book": 1.67,
-      "valore": -0.028
-     }
-    ],
-    "Doppia chance": [
-     {
-      "esito": "1X",
-      "p": 0.418,
-      "quota_giusta": 2.39,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "X2",
-      "p": 0.8126,
-      "quota_giusta": 1.23,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "12",
-      "p": 0.7694,
-      "quota_giusta": 1.3,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Under/Over": [
-     {
-      "esito": "Under 0.5",
-      "p": 0.0495,
-      "quota_giusta": 20.19,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "Over 0.5",
-      "p": 0.9505,
-      "quota_giusta": 1.05,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "Under 1.5",
-      "p": 0.1618,
-      "quota_giusta": 6.18,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "Over 1.5",
-      "p": 0.8382,
-      "quota_giusta": 1.19,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "Under 2.5",
-      "p": 0.3792,
-      "quota_giusta": 2.64,
-      "quota_book": 2.38,
-      "valore": -0.098
-     },
-     {
-      "esito": "Over 2.5",
-      "p": 0.6208,
-      "quota_giusta": 1.61,
-      "quota_book": 1.57,
-      "valore": -0.025
-     },
-     {
-      "esito": "Under 3.5",
-      "p": 0.6018,
-      "quota_giusta": 1.66,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "Over 3.5",
-      "p": 0.3982,
-      "quota_giusta": 2.51,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "Under 4.5",
-      "p": 0.78,
-      "quota_giusta": 1.28,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "Over 4.5",
-      "p": 0.22,
-      "quota_giusta": 4.55,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Goal/No Goal": [
-     {
-      "esito": "Goal",
-      "p": 0.5988,
-      "quota_giusta": 1.67,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "No Goal",
-      "p": 0.4012,
-      "quota_giusta": 2.49,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Multigol": [
-     {
-      "esito": "1-2",
-      "p": 0.3297,
-      "quota_giusta": 3.03,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "1-3",
-      "p": 0.5522,
-      "quota_giusta": 1.81,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "1-4",
-      "p": 0.7305,
-      "quota_giusta": 1.37,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "1-5",
-      "p": 0.8447,
-      "quota_giusta": 1.18,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2-3",
-      "p": 0.4399,
-      "quota_giusta": 2.27,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2-4",
-      "p": 0.6182,
-      "quota_giusta": 1.62,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2-5",
-      "p": 0.7324,
-      "quota_giusta": 1.37,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "3-4",
-      "p": 0.4008,
-      "quota_giusta": 2.49,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "3-5",
-      "p": 0.515,
-      "quota_giusta": 1.94,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "4-6",
-      "p": 0.3534,
-      "quota_giusta": 2.83,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Somma gol": [
-     {
-      "esito": "0",
-      "p": 0.0495,
-      "quota_giusta": 20.19,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "1",
-      "p": 0.1123,
-      "quota_giusta": 8.9,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2",
-      "p": 0.2173,
-      "quota_giusta": 4.6,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "3",
-      "p": 0.2226,
-      "quota_giusta": 4.49,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "4",
-      "p": 0.1782,
-      "quota_giusta": 5.61,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "5",
-      "p": 0.1142,
-      "quota_giusta": 8.76,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "6+",
-      "p": 0.1058,
-      "quota_giusta": 9.45,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Handicap casa -2": [
-     {
-      "esito": "1",
-      "p": 0.0218,
-      "quota_giusta": 45.91,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "X",
-      "p": 0.0521,
-      "quota_giusta": 19.2,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2",
-      "p": 0.9261,
-      "quota_giusta": 1.08,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Handicap casa -1": [
-     {
-      "esito": "1",
-      "p": 0.0739,
-      "quota_giusta": 13.54,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "X",
-      "p": 0.1149,
-      "quota_giusta": 8.71,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2",
-      "p": 0.8113,
-      "quota_giusta": 1.23,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Handicap casa +1": [
-     {
-      "esito": "1",
-      "p": 0.4139,
-      "quota_giusta": 2.42,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "X",
-      "p": 0.2213,
-      "quota_giusta": 4.52,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2",
-      "p": 0.3648,
-      "quota_giusta": 2.74,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Handicap casa +2": [
-     {
-      "esito": "1",
-      "p": 0.6352,
-      "quota_giusta": 1.57,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "X",
-      "p": 0.1802,
-      "quota_giusta": 5.55,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2",
-      "p": 0.1846,
-      "quota_giusta": 5.42,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Risultato esatto": [
-     {
-      "esito": "1-1",
-      "p": 0.1037,
-      "quota_giusta": 9.64,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "1-2",
-      "p": 0.0987,
-      "quota_giusta": 10.13,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "0-2",
-      "p": 0.0882,
-      "quota_giusta": 11.34,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "0-1",
-      "p": 0.0757,
-      "quota_giusta": 13.21,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "1-3",
-      "p": 0.0686,
-      "quota_giusta": 14.58,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "0-3",
-      "p": 0.0612,
-      "quota_giusta": 16.34,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2-2",
-      "p": 0.0553,
-      "quota_giusta": 18.08,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2-1",
-      "p": 0.0531,
-      "quota_giusta": 18.83,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "0-0",
-      "p": 0.0495,
-      "quota_giusta": 20.19,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2-3",
-      "p": 0.0384,
-      "quota_giusta": 26.04,
-      "quota_book": null,
-      "valore": null
-     }
-    ]
-   },
-   "analisi": {
-    "casa": {
-     "forma": "PPPPP",
-     "punti_5": 0,
-     "gf_5": 0.8,
-     "gs_5": 3.4,
-     "xf_5": null,
-     "xs_5": null,
-     "over_10": 7,
-     "goal_10": 7,
-     "porta_inviolata_10": 0,
-     "a_secco_10": 3,
-     "n_10": 10,
-     "luogo": "in casa",
-     "luogo_vnp": [
-      2,
-      1,
-      3
-     ],
-     "luogo_gf": 1.7,
-     "luogo_gs": 2.7,
-     "pos_attacco": 13,
-     "pos_difesa": 20,
-     "squadre": 20,
-     "forza": [],
-     "debole": [
-      "Difesa tra le più battute (20° su 20, 2,6 gol subiti a partita)",
-      "Momento negativo: 0 punti nelle ultime 5 (PPPPP)",
-      "Fatica in casa: 3 sconfitte su 6 quest'anno"
-     ]
-    },
-    "trasf": {
-     "forma": "NVPNV",
-     "punti_5": 8,
-     "gf_5": 1.8,
-     "gs_5": 1.4,
-     "xf_5": null,
-     "xs_5": null,
-     "over_10": 4,
-     "goal_10": 5,
-     "porta_inviolata_10": 3,
-     "a_secco_10": 2,
-     "n_10": 10,
-     "luogo": "in trasferta",
-     "luogo_vnp": [
-      2,
-      1,
-      3
-     ],
-     "luogo_gf": 1.5,
-     "luogo_gs": 1.3,
-     "pos_attacco": 9,
-     "pos_difesa": 5,
-     "squadre": 20,
-     "forza": [
-      "Difesa tra le più solide (5° su 20, 1,2 gol subiti a partita)"
-     ],
-     "debole": [
-      "Fatica in trasferta: 3 sconfitte su 6 quest'anno"
-     ]
-    },
-    "chiavi": [
-     "Entrambe segnano spesso e subiscono spesso: Goal in 12 delle loro ultime 20 partite.",
-     "Momento molto diverso: 0 punti contro 8 nelle ultime 5.",
-     "Per il modello l'esito sui gol più probabile è Over 2.5 (62%)."
-    ]
-   },
-   "spiegazione": {
-    "frase": "Favorita per il modello: Napoli (58%), soprattutto per le quote dei bookmaker (57% di probabilità). A favore di Sassuolo invece: pi-ratings.",
-    "fattori": [
-     {
-      "fattore": "Quote dei bookmaker",
-      "peso": -1.665,
-      "quota": 0.897,
-      "verso": "Napoli"
-     },
-     {
-      "fattore": "Pi-ratings",
-      "peso": 0.167,
-      "quota": 0.09,
-      "verso": "Sassuolo"
-     },
-     {
-      "fattore": "Valore delle rose",
-      "peso": -0.025,
-      "quota": 0.013,
-      "verso": "Napoli"
-     }
-    ],
-    "dati": {
-     "book": [
-      0.201,
-      0.2273,
-      0.5717
-     ],
-     "valore_casa": 219,
-     "valore_trasf": 424,
-     "diff_xg": null
-    }
-   },
-   "consiglio": {
-    "mercato": "Under/Over",
-    "esito": "Over 2.5",
-    "p": 0.621,
-    "quota_giusta": 1.61,
-    "quota_book": 1.57,
-    "fiducia": "media",
-    "budget": 2.0,
-    "storico_fascia": {
-     "partite": 692,
-     "uscite": 0.65
-    }
-   },
-   "racconto": [
-    "Sassuolo arriva in difficoltà: 0 punti nelle ultime cinque (P-P-P-P-P); in casa quest'anno ha raccolto 2 vittorie, 1 pareggio e 3 sconfitte. Napoli arriva in un periodo altalenante: 8 punti nelle ultime cinque (N-V-P-N-V); in trasferta quest'anno ha raccolto 2 vittorie, 1 pareggio e 3 sconfitte.",
-    "Ci aspettiamo una partita aperta, con gol da entrambe le parti. Il modello stima 1,1 gol attesi per Sassuolo e 2,1 per Napoli, con Napoli a fare la partita. Over 2.5 al 62%, entrambe a segno al 60%. Nelle loro ultime partite l'Over è uscito 11 volte su 20 e il Goal 12 su 20.",
-    "Sul segno il modello vede avanti Napoli (58%), con il pareggio al 23% e Sassuolo al 19%. A spingere verso Napoli sono soprattutto quote dei bookmaker.",
-    "Negli ultimi 5 precedenti in Serie A: 0 vittorie di Sassuolo, 0 pareggi, 5 di Napoli. I più recenti: Sassuolo–Napoli 1-6 (2024), Sassuolo–Napoli 0-2 (2025), Napoli–Sassuolo 1-0 (2026). I precedenti contano poco nel modello, ma danno il polso della sfida.",
-    "In sintesi: la giocata più solida è Over 2.5 (Under/Over) al 62%, fiducia media, 2% del budget. Risultato esatto più probabile: 1-1 o 1-2."
-   ],
-   "giornata_key": "2026-48W"
-  },
-  {
-   "data": "2026-11-29",
-   "ora": "18:00",
-   "casa": "Roma",
-   "trasf": "Monza",
-   "valori_usati": true,
-   "gol_attesi": 3.82,
-   "mercati": {
-    "1X2": [
-     {
-      "esito": "1",
-      "p": 0.8219,
-      "quota_giusta": 1.22,
-      "quota_book": 1.18,
-      "valore": -0.03
-     },
-     {
-      "esito": "X",
-      "p": 0.1217,
-      "quota_giusta": 8.22,
-      "quota_book": 7.0,
-      "valore": -0.148
-     },
-     {
-      "esito": "2",
-      "p": 0.0565,
-      "quota_giusta": 17.71,
-      "quota_book": 15.0,
-      "valore": -0.153
-     }
-    ],
-    "Doppia chance": [
-     {
-      "esito": "1X",
-      "p": 0.9435,
-      "quota_giusta": 1.06,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "X2",
-      "p": 0.1781,
-      "quota_giusta": 5.61,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "12",
-      "p": 0.8783,
-      "quota_giusta": 1.14,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Under/Over": [
-     {
-      "esito": "Under 0.5",
-      "p": 0.0268,
-      "quota_giusta": 37.35,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "Over 0.5",
-      "p": 0.9732,
-      "quota_giusta": 1.03,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "Under 1.5",
-      "p": 0.1011,
-      "quota_giusta": 9.89,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "Over 1.5",
-      "p": 0.8989,
-      "quota_giusta": 1.11,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "Under 2.5",
-      "p": 0.2661,
-      "quota_giusta": 3.76,
-      "quota_book": 3.4,
-      "valore": -0.095
-     },
-     {
-      "esito": "Over 2.5",
-      "p": 0.7339,
-      "quota_giusta": 1.36,
-      "quota_book": 1.33,
-      "valore": -0.024
-     },
-     {
-      "esito": "Under 3.5",
-      "p": 0.4699,
-      "quota_giusta": 2.13,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "Over 3.5",
-      "p": 0.5301,
-      "quota_giusta": 1.89,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "Under 4.5",
-      "p": 0.6645,
-      "quota_giusta": 1.5,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "Over 4.5",
-      "p": 0.3355,
-      "quota_giusta": 2.98,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Goal/No Goal": [
-     {
-      "esito": "Goal",
-      "p": 0.5115,
-      "quota_giusta": 1.96,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "No Goal",
-      "p": 0.4885,
-      "quota_giusta": 2.05,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Multigol": [
-     {
-      "esito": "1-2",
-      "p": 0.2393,
-      "quota_giusta": 4.18,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "1-3",
-      "p": 0.4432,
-      "quota_giusta": 2.26,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "1-4",
-      "p": 0.6378,
-      "quota_giusta": 1.57,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "1-5",
-      "p": 0.7864,
-      "quota_giusta": 1.27,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2-3",
-      "p": 0.3689,
-      "quota_giusta": 2.71,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2-4",
-      "p": 0.5635,
-      "quota_giusta": 1.77,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2-5",
-      "p": 0.7121,
-      "quota_giusta": 1.4,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "3-4",
-      "p": 0.3985,
-      "quota_giusta": 2.51,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "3-5",
-      "p": 0.5471,
-      "quota_giusta": 1.83,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "4-6",
-      "p": 0.4378,
-      "quota_giusta": 2.28,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Somma gol": [
-     {
-      "esito": "0",
-      "p": 0.0268,
-      "quota_giusta": 37.35,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "1",
-      "p": 0.0743,
-      "quota_giusta": 13.46,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2",
-      "p": 0.165,
-      "quota_giusta": 6.06,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "3",
-      "p": 0.2039,
-      "quota_giusta": 4.91,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "4",
-      "p": 0.1946,
-      "quota_giusta": 5.14,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "5",
-      "p": 0.1486,
-      "quota_giusta": 6.73,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "6+",
-      "p": 0.1869,
-      "quota_giusta": 5.35,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Handicap casa -2": [
-     {
-      "esito": "1",
-      "p": 0.4358,
-      "quota_giusta": 2.29,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "X",
-      "p": 0.2095,
-      "quota_giusta": 4.77,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2",
-      "p": 0.3547,
-      "quota_giusta": 2.82,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Handicap casa -1": [
-     {
-      "esito": "1",
-      "p": 0.6453,
-      "quota_giusta": 1.55,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "X",
-      "p": 0.1772,
-      "quota_giusta": 5.64,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2",
-      "p": 0.1775,
-      "quota_giusta": 5.63,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Handicap casa +1": [
-     {
-      "esito": "1",
-      "p": 0.9435,
-      "quota_giusta": 1.06,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "X",
-      "p": 0.0403,
-      "quota_giusta": 24.8,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2",
-      "p": 0.0162,
-      "quota_giusta": 61.77,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Handicap casa +2": [
-     {
-      "esito": "1",
-      "p": 0.9838,
-      "quota_giusta": 1.02,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "X",
-      "p": 0.0129,
-      "quota_giusta": 77.7,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2",
-      "p": 0.0033,
-      "quota_giusta": 301.18,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Risultato esatto": [
-     {
-      "esito": "3-0",
-      "p": 0.1049,
-      "quota_giusta": 9.53,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2-0",
-      "p": 0.1029,
-      "quota_giusta": 9.72,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "4-0",
-      "p": 0.0803,
-      "quota_giusta": 12.46,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "3-1",
-      "p": 0.0796,
-      "quota_giusta": 12.57,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2-1",
-      "p": 0.078,
-      "quota_giusta": 12.82,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "1-0",
-      "p": 0.0624,
-      "quota_giusta": 16.01,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "4-1",
-      "p": 0.0609,
-      "quota_giusta": 16.43,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "1-1",
-      "p": 0.0558,
-      "quota_giusta": 17.92,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "5-0",
-      "p": 0.0491,
-      "quota_giusta": 20.36,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "5-1",
-      "p": 0.0372,
-      "quota_giusta": 26.85,
-      "quota_book": null,
-      "valore": null
-     }
-    ]
-   },
-   "analisi": {
-    "casa": {
-     "forma": "NVVVV",
-     "punti_5": 13,
-     "gf_5": 4.0,
-     "gs_5": 1.6,
-     "xf_5": null,
-     "xs_5": null,
-     "over_10": 7,
-     "goal_10": 6,
-     "porta_inviolata_10": 4,
-     "a_secco_10": 1,
-     "n_10": 10,
-     "luogo": "in casa",
-     "luogo_vnp": [
-      5,
-      1,
-      0
-     ],
-     "luogo_gf": 2.8,
-     "luogo_gs": 0.8,
-     "pos_attacco": 1,
-     "pos_difesa": 3,
-     "squadre": 20,
-     "forza": [
-      "Attacco tra i migliori del campionato (1° su 20, 3,0 gol a partita)",
-      "Difesa tra le più solide (3° su 20, 0,9 gol subiti a partita)",
-      "In gran forma: 13 punti nelle ultime 5 (NVVVV)",
-      "Forte in casa: 5 vittorie su 6 quest'anno"
-     ],
-     "debole": []
-    },
-    "trasf": {
-     "forma": "PPPPV",
-     "punti_5": 3,
-     "gf_5": 1.4,
-     "gs_5": 2.0,
-     "xf_5": null,
-     "xs_5": null,
-     "over_10": 8,
-     "goal_10": 7,
-     "porta_inviolata_10": 2,
-     "a_secco_10": 1,
-     "n_10": 10,
-     "luogo": "in trasferta",
-     "luogo_vnp": [
-      0,
-      1,
-      5
-     ],
-     "luogo_gf": 1.3,
-     "luogo_gs": 2.7,
-     "pos_attacco": 7,
-     "pos_difesa": 15,
-     "squadre": 20,
-     "forza": [],
-     "debole": [
-      "Momento negativo: 3 punti nelle ultime 5 (PPPPV)",
-      "Fatica in trasferta: 5 sconfitte su 6 quest'anno"
-     ]
-    },
-    "chiavi": [
-     "Roma: uno degli attacchi migliori contro una delle difese più deboli, occhio ai gol di casa.",
-     "Entrambe segnano spesso e subiscono spesso: Goal in 13 delle loro ultime 20 partite.",
-     "Over 2.5 in 15 delle loro ultime 20 partite.",
-     "Momento molto diverso: 13 punti contro 3 nelle ultime 5."
-    ]
-   },
-   "spiegazione": {
-    "frase": "Favorita per il modello: Roma (82%), soprattutto per le quote dei bookmaker (80% di probabilità). A favore di Monza invece: pi-ratings.",
-    "fattori": [
-     {
-      "fattore": "Quote dei bookmaker",
-      "peso": 2.535,
-      "quota": 0.876,
-      "verso": "Roma"
-     },
-     {
-      "fattore": "Pi-ratings",
-      "peso": -0.303,
-      "quota": 0.105,
-      "verso": "Monza"
-     },
-     {
-      "fattore": "Valore delle rose",
-      "peso": 0.056,
-      "quota": 0.019,
-      "verso": "Roma"
-     }
-    ],
-    "dati": {
-     "book": [
-      0.8018,
-      0.1352,
-      0.0631
-     ],
-     "valore_casa": 498,
-     "valore_trasf": 112,
-     "diff_xg": null
-    }
-   },
-   "consiglio": {
-    "mercato": "1X2",
-    "esito": "1",
-    "p": 0.822,
-    "quota_giusta": 1.22,
-    "quota_book": 1.18,
-    "fiducia": "alta",
-    "budget": 3.0,
-    "storico_fascia": {
-     "partite": 297,
-     "uscite": 0.717
-    }
-   },
-   "racconto": [
-    "Roma arriva lanciatissima: 13 punti nelle ultime cinque (N-V-V-V-V); in casa quest'anno ha raccolto 5 vittorie, 1 pareggio e 0 sconfitte. Monza arriva in difficoltà: 3 punti nelle ultime cinque (P-P-P-P-V); in trasferta quest'anno ha raccolto 0 vittorie, 1 pareggio e 5 sconfitte.",
-    "Il duello chiave è tra l'attacco di Roma, 1° per gol segnati, e una difesa, quella di Monza, che è solo 15ª per gol subiti.",
-    "Ci aspettiamo una partita con parecchi gol, ma non per forza equilibrata. Il modello stima 3,1 gol attesi per Roma e 0,8 per Monza, con Roma a fare la partita. Over 2.5 al 73%, entrambe a segno al 51%. Nelle loro ultime partite l'Over è uscito 15 volte su 20 e il Goal 13 su 20.",
-    "Sul segno il modello vede avanti Roma (82%), con il pareggio al 12% e Monza al 6%. A spingere verso Roma sono soprattutto quote dei bookmaker. L'unico segnale a favore di Monza viene da pi-ratings, non abbastanza per ribaltare il quadro. Il pareggio resta un'ipotesi secondaria: servirebbe una giornata storta del favorito.",
-    "Negli ultimi 5 precedenti in Serie A: 3 vittorie di Roma, 2 pareggi, 0 di Monza. I più recenti: Monza–Roma 1-4 (2024), Monza–Roma 1-1 (2024), Roma–Monza 4-0 (2025). I precedenti contano poco nel modello, ma danno il polso della sfida.",
-    "In sintesi: la giocata più solida è 1 (1X2) al 82%, fiducia alta, 3% del budget. Risultato esatto più probabile: 3-0 o 2-0."
-   ],
-   "giornata_key": "2026-48W"
-  },
-  {
-   "data": "2026-11-29",
-   "ora": "20:45",
-   "casa": "Como",
-   "trasf": "Juventus",
-   "valori_usati": true,
-   "gol_attesi": 2.85,
-   "mercati": {
-    "1X2": [
-     {
-      "esito": "1",
-      "p": 0.4907,
-      "quota_giusta": 2.04,
-      "quota_book": 1.91,
-      "valore": -0.063
-     },
-     {
-      "esito": "X",
-      "p": 0.2813,
-      "quota_giusta": 3.55,
-      "quota_book": 3.6,
-      "valore": 0.013
-     },
-     {
-      "esito": "2",
-      "p": 0.2279,
-      "quota_giusta": 4.39,
-      "quota_book": 4.0,
-      "valore": -0.088
-     }
-    ],
-    "Doppia chance": [
-     {
-      "esito": "1X",
-      "p": 0.7721,
-      "quota_giusta": 1.3,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "X2",
-      "p": 0.5093,
-      "quota_giusta": 1.96,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "12",
-      "p": 0.7187,
-      "quota_giusta": 1.39,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Under/Over": [
-     {
-      "esito": "Under 0.5",
-      "p": 0.0684,
-      "quota_giusta": 14.61,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "Over 0.5",
-      "p": 0.9316,
-      "quota_giusta": 1.07,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "Under 1.5",
-      "p": 0.2123,
-      "quota_giusta": 4.71,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "Over 1.5",
-      "p": 0.7877,
-      "quota_giusta": 1.27,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "Under 2.5",
-      "p": 0.4578,
-      "quota_giusta": 2.18,
-      "quota_book": 2.0,
-      "valore": -0.084
-     },
-     {
-      "esito": "Over 2.5",
-      "p": 0.5422,
-      "quota_giusta": 1.84,
-      "quota_book": 1.8,
-      "valore": -0.024
-     },
-     {
-      "esito": "Under 3.5",
-      "p": 0.681,
-      "quota_giusta": 1.47,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "Over 3.5",
-      "p": 0.319,
-      "quota_giusta": 3.13,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "Under 4.5",
-      "p": 0.8399,
-      "quota_giusta": 1.19,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "Over 4.5",
-      "p": 0.1601,
-      "quota_giusta": 6.25,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Goal/No Goal": [
-     {
-      "esito": "Goal",
-      "p": 0.5646,
-      "quota_giusta": 1.77,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "No Goal",
-      "p": 0.4354,
-      "quota_giusta": 2.3,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Multigol": [
-     {
-      "esito": "1-2",
-      "p": 0.3894,
-      "quota_giusta": 2.57,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "1-3",
-      "p": 0.6125,
-      "quota_giusta": 1.63,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "1-4",
-      "p": 0.7715,
-      "quota_giusta": 1.3,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "1-5",
-      "p": 0.8621,
-      "quota_giusta": 1.16,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2-3",
-      "p": 0.4687,
-      "quota_giusta": 2.13,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2-4",
-      "p": 0.6276,
-      "quota_giusta": 1.59,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2-5",
-      "p": 0.7182,
-      "quota_giusta": 1.39,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "3-4",
-      "p": 0.3821,
-      "quota_giusta": 2.62,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "3-5",
-      "p": 0.4727,
-      "quota_giusta": 2.12,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "4-6",
-      "p": 0.2926,
-      "quota_giusta": 3.42,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Somma gol": [
-     {
-      "esito": "0",
-      "p": 0.0684,
-      "quota_giusta": 14.61,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "1",
-      "p": 0.1439,
-      "quota_giusta": 6.95,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2",
-      "p": 0.2455,
-      "quota_giusta": 4.07,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "3",
-      "p": 0.2232,
-      "quota_giusta": 4.48,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "4",
-      "p": 0.159,
-      "quota_giusta": 6.29,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "5",
-      "p": 0.0906,
-      "quota_giusta": 11.04,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "6+",
-      "p": 0.0695,
-      "quota_giusta": 14.39,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Handicap casa -2": [
-     {
-      "esito": "1",
-      "p": 0.1248,
-      "quota_giusta": 8.01,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "X",
-      "p": 0.158,
-      "quota_giusta": 6.33,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2",
-      "p": 0.7171,
-      "quota_giusta": 1.39,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Handicap casa -1": [
-     {
-      "esito": "1",
-      "p": 0.2829,
-      "quota_giusta": 3.54,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "X",
-      "p": 0.2235,
-      "quota_giusta": 4.48,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2",
-      "p": 0.4937,
-      "quota_giusta": 2.03,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Handicap casa +1": [
-     {
-      "esito": "1",
-      "p": 0.7648,
-      "quota_giusta": 1.31,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "X",
-      "p": 0.1408,
-      "quota_giusta": 7.1,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2",
-      "p": 0.0944,
-      "quota_giusta": 10.59,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Handicap casa +2": [
-     {
-      "esito": "1",
-      "p": 0.9056,
-      "quota_giusta": 1.1,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "X",
-      "p": 0.0661,
-      "quota_giusta": 15.14,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2",
-      "p": 0.0284,
-      "quota_giusta": 35.25,
-      "quota_book": null,
-      "valore": null
-     }
-    ],
-    "Risultato esatto": [
-     {
-      "esito": "1-1",
-      "p": 0.1226,
-      "quota_giusta": 8.16,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2-1",
-      "p": 0.097,
-      "quota_giusta": 10.31,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "1-0",
-      "p": 0.0896,
-      "quota_giusta": 11.16,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2-0",
-      "p": 0.0867,
-      "quota_giusta": 11.54,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "0-0",
-      "p": 0.0684,
-      "quota_giusta": 14.61,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "1-2",
-      "p": 0.0627,
-      "quota_giusta": 15.95,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "3-1",
-      "p": 0.0559,
-      "quota_giusta": 17.88,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "2-2",
-      "p": 0.0542,
-      "quota_giusta": 18.43,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "0-1",
-      "p": 0.0542,
-      "quota_giusta": 18.44,
-      "quota_book": null,
-      "valore": null
-     },
-     {
-      "esito": "3-0",
-      "p": 0.05,
-      "quota_giusta": 20.0,
-      "quota_book": null,
-      "valore": null
-     }
-    ]
-   },
-   "analisi": {
-    "casa": {
-     "forma": "VVVPV",
-     "punti_5": 12,
-     "gf_5": 1.6,
-     "gs_5": 0.6,
-     "xf_5": null,
-     "xs_5": null,
-     "over_10": 4,
-     "goal_10": 4,
-     "porta_inviolata_10": 4,
-     "a_secco_10": 3,
-     "n_10": 10,
-     "luogo": "in casa",
-     "luogo_vnp": [
-      4,
-      1,
-      0
-     ],
-     "luogo_gf": 1.4,
-     "luogo_gs": 0.2,
-     "pos_attacco": 7,
-     "pos_difesa": 2,
-     "squadre": 20,
-     "forza": [
-      "Difesa tra le più solide (2° su 20, 0,8 gol subiti a partita)",
-      "In gran forma: 12 punti nelle ultime 5 (VVVPV)",
-      "Forte in casa: 4 vittorie su 5 quest'anno"
-     ],
-     "debole": []
-    },
-    "trasf": {
-     "forma": "VPVNV",
-     "punti_5": 10,
-     "gf_5": 2.0,
-     "gs_5": 0.8,
-     "xf_5": null,
-     "xs_5": null,
-     "over_10": 4,
-     "goal_10": 4,
-     "porta_inviolata_10": 4,
-     "a_secco_10": 2,
-     "n_10": 10,
-     "luogo": "in trasferta",
-     "luogo_vnp": [
-      2,
-      2,
-      2
-     ],
-     "luogo_gf": 1.3,
-     "luogo_gs": 1.3,
-     "pos_attacco": 9,
-     "pos_difesa": 4,
-     "squadre": 20,
-     "forza": [
-      "Difesa tra le più solide (4° su 20, 1,0 gol subiti a partita)",
-      "In gran forma: 10 punti nelle ultime 5 (VPVNV)"
-     ],
-     "debole": []
-    },
-    "chiavi": [
-     "Per il modello l'esito sui gol più probabile è Goal (56%)."
-    ]
-   },
-   "spiegazione": {
-    "frase": "Favorita per il modello: Como (49%), soprattutto per le quote dei bookmaker (50% di probabilità).",
-    "fattori": [
-     {
-      "fattore": "Quote dei bookmaker",
-      "peso": 0.402,
-      "quota": 0.941,
-      "verso": "Como"
-     },
-     {
-      "fattore": "Pi-ratings",
-      "peso": -0.022,
-      "quota": 0.052,
-      "verso": "Juventus"
-     },
-     {
-      "fattore": "Valore delle rose",
-      "peso": -0.003,
-      "quota": 0.007,
-      "verso": "Juventus"
-     }
-    ],
-    "dati": {
-     "book": [
-      0.498,
-      0.2642,
-      0.2378
-     ],
-     "valore_casa": 568,
-     "valore_trasf": 613,
-     "diff_xg": null
-    }
-   },
-   "consiglio": {
-    "mercato": "Goal/No Goal",
-    "esito": "Goal",
-    "p": 0.565,
-    "quota_giusta": 1.77,
-    "quota_book": null,
-    "fiducia": "bassa",
-    "budget": 1.0,
-    "storico_fascia": {
-     "partite": 777,
-     "uscite": 0.615
-    }
-   },
-   "racconto": [
-    "Como arriva lanciatissima: 12 punti nelle ultime cinque (V-V-V-P-V); in casa quest'anno ha raccolto 4 vittorie, 1 pareggio e 0 sconfitte. Juventus arriva in un buon momento: 10 punti nelle ultime cinque (V-P-V-N-V); in trasferta quest'anno ha raccolto 2 vittorie, 2 pareggi e 2 sconfitte.",
-    "Si affrontano due delle difese più solide del campionato (Como 2ª, Juventus 4ª per gol subiti).",
-    "Ci aspettiamo una partita dal punteggio incerto, che può prendere qualsiasi direzione. Il modello stima 1,7 gol attesi per Como e 1,1 per Juventus, con Como a fare la partita. Over 2.5 al 54%, entrambe a segno al 56%. Nelle loro ultime partite l'Over è uscito 8 volte su 20 e il Goal 8 su 20.",
-    "Sul segno il modello vede avanti Como (49%), con il pareggio al 28% e Juventus al 23%. A spingere verso Como sono soprattutto quote dei bookmaker.",
-    "Negli ultimi 4 precedenti in Serie A: 2 vittorie di Como, 0 pareggi, 2 di Juventus. I più recenti: Como–Juventus 1-2 (2025), Como–Juventus 2-0 (2025), Juventus–Como 0-2 (2026). I precedenti contano poco nel modello, ma danno il polso della sfida.",
-    "In sintesi: la giocata più solida è Goal (Goal/No Goal) al 56%, fiducia bassa, 1% del budget. Risultato esatto più probabile: 1-1 o 2-1."
-   ],
-   "giornata_key": "2026-48W"
-  },
   {
    "data": "2026-11-30",
    "ora": "18:30",
@@ -2270,71 +62,71 @@
     "Under/Over": [
      {
       "esito": "Under 0.5",
-      "p": 0.0523,
-      "quota_giusta": 19.13,
+      "p": 0.0522,
+      "quota_giusta": 19.17,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "Over 0.5",
-      "p": 0.9477,
+      "p": 0.9478,
       "quota_giusta": 1.06,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "Under 1.5",
-      "p": 0.1687,
-      "quota_giusta": 5.93,
+      "p": 0.1683,
+      "quota_giusta": 5.94,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "Over 1.5",
-      "p": 0.8313,
+      "p": 0.8317,
       "quota_giusta": 1.2,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "Under 2.5",
-      "p": 0.3907,
+      "p": 0.3902,
       "quota_giusta": 2.56,
       "quota_book": 2.3,
-      "valore": -0.101
+      "valore": -0.103
      },
      {
       "esito": "Over 2.5",
-      "p": 0.6093,
+      "p": 0.6098,
       "quota_giusta": 1.64,
       "quota_book": 1.62,
-      "valore": -0.013
+      "valore": -0.012
      },
      {
       "esito": "Under 3.5",
-      "p": 0.614,
+      "p": 0.6134,
       "quota_giusta": 1.63,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "Over 3.5",
-      "p": 0.386,
+      "p": 0.3866,
       "quota_giusta": 2.59,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "Under 4.5",
-      "p": 0.7897,
+      "p": 0.7892,
       "quota_giusta": 1.27,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "Over 4.5",
-      "p": 0.2103,
-      "quota_giusta": 4.76,
+      "p": 0.2108,
+      "quota_giusta": 4.74,
       "quota_book": null,
       "valore": null
      }
@@ -2342,15 +134,15 @@
     "Goal/No Goal": [
      {
       "esito": "Goal",
-      "p": 0.6052,
+      "p": 0.6057,
       "quota_giusta": 1.65,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "No Goal",
-      "p": 0.3948,
-      "quota_giusta": 2.53,
+      "p": 0.3943,
+      "quota_giusta": 2.54,
       "quota_book": null,
       "valore": null
      }
@@ -2358,70 +150,70 @@
     "Multigol": [
      {
       "esito": "1-2",
-      "p": 0.3385,
-      "quota_giusta": 2.95,
+      "p": 0.338,
+      "quota_giusta": 2.96,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "1-3",
-      "p": 0.5617,
+      "p": 0.5612,
       "quota_giusta": 1.78,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "1-4",
-      "p": 0.7374,
+      "p": 0.7371,
       "quota_giusta": 1.36,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "1-5",
-      "p": 0.8481,
+      "p": 0.8479,
       "quota_giusta": 1.18,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "2-3",
-      "p": 0.4453,
+      "p": 0.4451,
       "quota_giusta": 2.25,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "2-4",
-      "p": 0.6211,
+      "p": 0.6209,
       "quota_giusta": 1.61,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "2-5",
-      "p": 0.7317,
+      "p": 0.7318,
       "quota_giusta": 1.37,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "3-4",
-      "p": 0.399,
+      "p": 0.3991,
       "quota_giusta": 2.51,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "3-5",
-      "p": 0.5096,
+      "p": 0.5099,
       "quota_giusta": 1.96,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "4-6",
-      "p": 0.3445,
+      "p": 0.3449,
       "quota_giusta": 2.9,
       "quota_book": null,
       "valore": null
@@ -2430,22 +222,22 @@
     "Somma gol": [
      {
       "esito": "0",
-      "p": 0.0523,
-      "quota_giusta": 19.13,
+      "p": 0.0522,
+      "quota_giusta": 19.17,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "1",
-      "p": 0.1164,
-      "quota_giusta": 8.59,
+      "p": 0.1161,
+      "quota_giusta": 8.61,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "2",
-      "p": 0.2221,
-      "quota_giusta": 4.5,
+      "p": 0.2219,
+      "quota_giusta": 4.51,
       "quota_book": null,
       "valore": null
      },
@@ -2458,22 +250,22 @@
      },
      {
       "esito": "4",
-      "p": 0.1757,
+      "p": 0.1759,
       "quota_giusta": 5.69,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "5",
-      "p": 0.1107,
-      "quota_giusta": 9.04,
+      "p": 0.1108,
+      "quota_giusta": 9.02,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "6+",
-      "p": 0.0996,
-      "quota_giusta": 10.04,
+      "p": 0.0999,
+      "quota_giusta": 10.01,
       "quota_book": null,
       "valore": null
      }
@@ -2482,7 +274,7 @@
      {
       "esito": "1",
       "p": 0.0272,
-      "quota_giusta": 36.76,
+      "quota_giusta": 36.71,
       "quota_book": null,
       "valore": null
      },
@@ -2495,7 +287,7 @@
      },
      {
       "esito": "2",
-      "p": 0.912,
+      "p": 0.9119,
       "quota_giusta": 1.1,
       "quota_book": null,
       "valore": null
@@ -2504,7 +296,7 @@
     "Handicap casa -1": [
      {
       "esito": "1",
-      "p": 0.088,
+      "p": 0.0881,
       "quota_giusta": 11.36,
       "quota_book": null,
       "valore": null
@@ -2519,7 +311,7 @@
      {
       "esito": "2",
       "p": 0.7843,
-      "quota_giusta": 1.27,
+      "quota_giusta": 1.28,
       "quota_book": null,
       "valore": null
      }
@@ -2527,7 +319,7 @@
     "Handicap casa +1": [
      {
       "esito": "1",
-      "p": 0.4522,
+      "p": 0.4521,
       "quota_giusta": 2.21,
       "quota_book": null,
       "valore": null
@@ -2541,8 +333,8 @@
      },
      {
       "esito": "2",
-      "p": 0.3283,
-      "quota_giusta": 3.05,
+      "p": 0.3285,
+      "quota_giusta": 3.04,
       "quota_book": null,
       "valore": null
      }
@@ -2550,7 +342,7 @@
     "Handicap casa +2": [
      {
       "esito": "1",
-      "p": 0.6717,
+      "p": 0.6715,
       "quota_giusta": 1.49,
       "quota_book": null,
       "valore": null
@@ -2564,8 +356,8 @@
      },
      {
       "esito": "2",
-      "p": 0.1588,
-      "quota_giusta": 6.3,
+      "p": 0.1589,
+      "quota_giusta": 6.29,
       "quota_book": null,
       "valore": null
      }
@@ -2573,8 +365,8 @@
     "Risultato esatto": [
      {
       "esito": "1-1",
-      "p": 0.109,
-      "quota_giusta": 9.17,
+      "p": 0.1089,
+      "quota_giusta": 9.18,
       "quota_book": null,
       "valore": null
      },
@@ -2587,22 +379,22 @@
      },
      {
       "esito": "0-2",
-      "p": 0.0832,
-      "quota_giusta": 12.02,
+      "p": 0.0831,
+      "quota_giusta": 12.03,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "0-1",
-      "p": 0.0751,
-      "quota_giusta": 13.31,
+      "p": 0.075,
+      "quota_giusta": 13.34,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "1-3",
-      "p": 0.0644,
-      "quota_giusta": 15.52,
+      "p": 0.0645,
+      "quota_giusta": 15.51,
       "quota_book": null,
       "valore": null
      },
@@ -2616,7 +408,7 @@
      {
       "esito": "2-2",
       "p": 0.0579,
-      "quota_giusta": 17.28,
+      "quota_giusta": 17.27,
       "quota_book": null,
       "valore": null
      },
@@ -2629,15 +421,15 @@
      },
      {
       "esito": "0-0",
-      "p": 0.0523,
-      "quota_giusta": 19.13,
+      "p": 0.0522,
+      "quota_giusta": 19.17,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "1-0",
       "p": 0.0412,
-      "quota_giusta": 24.25,
+      "quota_giusta": 24.3,
       "quota_book": null,
       "valore": null
      }
@@ -2664,15 +456,15 @@
      ],
      "luogo_gf": 1.0,
      "luogo_gs": 2.4,
-     "pos_attacco": 17,
-     "pos_difesa": 15,
+     "pos_attacco": 16,
+     "pos_difesa": 17,
      "squadre": 20,
      "forza": [],
      "debole": [
-      "Attacco tra i meno prolifici (17° su 20, 1,0 gol a partita)",
+      "Attacco tra i meno prolifici (16° su 20, 1,0 gol a partita)",
+      "Difesa tra le più battute (17° su 20, 2,1 gol subiti a partita)",
       "Momento negativo: 1 punti nelle ultime 5 (PPPNP)",
-      "Fatica in casa: 4 sconfitte su 5 quest'anno",
-      "A secco in 4 delle ultime 10"
+      "Fatica in casa: 4 sconfitte su 5 quest'anno"
      ]
     },
     "trasf": {
@@ -2695,8 +487,8 @@
      ],
      "luogo_gf": 1.2,
      "luogo_gs": 1.8,
-     "pos_attacco": 6,
-     "pos_difesa": 14,
+     "pos_attacco": 7,
+     "pos_difesa": 15,
      "squadre": 20,
      "forza": [],
      "debole": [
@@ -2704,7 +496,6 @@
      ]
     },
     "chiavi": [
-     "Atalanta: uno degli attacchi migliori contro una delle difese più deboli, il gol in trasferta è probabile.",
      "Entrambe segnano spesso e subiscono spesso: Goal in 12 delle loro ultime 20 partite.",
      "Over 2.5 in 15 delle loro ultime 20 partite.",
      "Per il modello l'esito sui gol più probabile è Over 2.5 (61%)."
@@ -2746,7 +537,7 @@
    "consiglio": {
     "mercato": "Under/Over",
     "esito": "Over 2.5",
-    "p": 0.609,
+    "p": 0.61,
     "quota_giusta": 1.64,
     "quota_book": 1.62,
     "fiducia": "media",
@@ -2758,7 +549,6 @@
    },
    "racconto": [
     "Lecce arriva in difficoltà: 1 punto nelle ultime cinque (P-P-P-N-P); in casa quest'anno ha raccolto 1 vittoria, 0 pareggi e 4 sconfitte. Atalanta arriva in un periodo altalenante: 6 punti nelle ultime cinque (N-N-P-V-N); in trasferta quest'anno ha raccolto 1 vittoria, 1 pareggio e 3 sconfitte.",
-    "Il pericolo per Lecce arriva dall'attacco di Atalanta, 6° per gol segnati, contro una difesa di casa che è solo 15ª per gol subiti.",
     "Ci aspettiamo una partita aperta, con gol da entrambe le parti. Il modello stima 1,2 gol attesi per Lecce e 2,0 per Atalanta, con Atalanta a fare la partita. Over 2.5 al 61%, entrambe a segno al 61%. Nelle loro ultime partite l'Over è uscito 15 volte su 20 e il Goal 12 su 20.",
     "Sul segno il modello vede avanti Atalanta (53%), con il pareggio al 27% e Lecce al 21%. A spingere verso Atalanta sono soprattutto quote dei bookmaker.",
     "Negli ultimi 5 precedenti in Serie A: 0 vittorie di Lecce, 1 pareggio, 4 di Atalanta. I più recenti: Atalanta–Lecce 1-1 (2025), Atalanta–Lecce 4-1 (2025), Lecce–Atalanta 0-3 (2026). I precedenti contano poco nel modello, ma danno il polso della sfida.",
@@ -2823,71 +613,71 @@
     "Under/Over": [
      {
       "esito": "Under 0.5",
-      "p": 0.0773,
-      "quota_giusta": 12.94,
+      "p": 0.0772,
+      "quota_giusta": 12.95,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "Over 0.5",
-      "p": 0.9227,
+      "p": 0.9228,
       "quota_giusta": 1.08,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "Under 1.5",
-      "p": 0.2385,
-      "quota_giusta": 4.19,
+      "p": 0.2382,
+      "quota_giusta": 4.2,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "Over 1.5",
-      "p": 0.7615,
+      "p": 0.7618,
       "quota_giusta": 1.31,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "Under 2.5",
-      "p": 0.4935,
+      "p": 0.4932,
       "quota_giusta": 2.03,
       "quota_book": 1.91,
-      "valore": -0.057
+      "valore": -0.058
      },
      {
       "esito": "Over 2.5",
-      "p": 0.5065,
+      "p": 0.5068,
       "quota_giusta": 1.97,
       "quota_book": 1.91,
-      "valore": -0.033
+      "valore": -0.032
      },
      {
       "esito": "Under 3.5",
-      "p": 0.714,
+      "p": 0.7137,
       "quota_giusta": 1.4,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "Over 3.5",
-      "p": 0.286,
-      "quota_giusta": 3.5,
+      "p": 0.2863,
+      "quota_giusta": 3.49,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "Under 4.5",
-      "p": 0.8628,
+      "p": 0.8627,
       "quota_giusta": 1.16,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "Over 4.5",
-      "p": 0.1372,
-      "quota_giusta": 7.29,
+      "p": 0.1373,
+      "quota_giusta": 7.28,
       "quota_book": null,
       "valore": null
      }
@@ -2895,14 +685,14 @@
     "Goal/No Goal": [
      {
       "esito": "Goal",
-      "p": 0.5009,
+      "p": 0.5011,
       "quota_giusta": 2.0,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "No Goal",
-      "p": 0.4991,
+      "p": 0.4989,
       "quota_giusta": 2.0,
       "quota_book": null,
       "valore": null
@@ -2911,21 +701,21 @@
     "Multigol": [
      {
       "esito": "1-2",
-      "p": 0.4162,
+      "p": 0.416,
       "quota_giusta": 2.4,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "1-3",
-      "p": 0.6367,
+      "p": 0.6365,
       "quota_giusta": 1.57,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "1-4",
-      "p": 0.7855,
+      "p": 0.7854,
       "quota_giusta": 1.27,
       "quota_book": null,
       "valore": null
@@ -2953,29 +743,29 @@
      },
      {
       "esito": "2-5",
-      "p": 0.7048,
+      "p": 0.7049,
       "quota_giusta": 1.42,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "3-4",
-      "p": 0.3693,
+      "p": 0.3694,
       "quota_giusta": 2.71,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "3-5",
-      "p": 0.4497,
+      "p": 0.4499,
       "quota_giusta": 2.22,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "4-6",
-      "p": 0.2654,
-      "quota_giusta": 3.77,
+      "p": 0.2656,
+      "quota_giusta": 3.76,
       "quota_book": null,
       "valore": null
      }
@@ -2983,21 +773,21 @@
     "Somma gol": [
      {
       "esito": "0",
-      "p": 0.0773,
-      "quota_giusta": 12.94,
+      "p": 0.0772,
+      "quota_giusta": 12.95,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "1",
-      "p": 0.1612,
+      "p": 0.161,
       "quota_giusta": 6.21,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "2",
-      "p": 0.2551,
+      "p": 0.255,
       "quota_giusta": 3.92,
       "quota_book": null,
       "valore": null
@@ -3005,28 +795,28 @@
      {
       "esito": "3",
       "p": 0.2205,
-      "quota_giusta": 4.54,
+      "quota_giusta": 4.53,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "4",
-      "p": 0.1488,
-      "quota_giusta": 6.72,
+      "p": 0.1489,
+      "quota_giusta": 6.71,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "5",
-      "p": 0.0804,
-      "quota_giusta": 12.44,
+      "p": 0.0805,
+      "quota_giusta": 12.43,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "6+",
-      "p": 0.0568,
-      "quota_giusta": 17.62,
+      "p": 0.0569,
+      "quota_giusta": 17.59,
       "quota_book": null,
       "valore": null
      }
@@ -3035,14 +825,14 @@
      {
       "esito": "1",
       "p": 0.014,
-      "quota_giusta": 71.31,
+      "quota_giusta": 71.25,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "X",
       "p": 0.0431,
-      "quota_giusta": 23.19,
+      "quota_giusta": 23.18,
       "quota_book": null,
       "valore": null
      },
@@ -3058,7 +848,7 @@
      {
       "esito": "1",
       "p": 0.0572,
-      "quota_giusta": 17.5,
+      "quota_giusta": 17.49,
       "quota_book": null,
       "valore": null
      },
@@ -3080,7 +870,7 @@
     "Handicap casa +1": [
      {
       "esito": "1",
-      "p": 0.415,
+      "p": 0.4149,
       "quota_giusta": 2.41,
       "quota_book": null,
       "valore": null
@@ -3094,7 +884,7 @@
      },
      {
       "esito": "2",
-      "p": 0.345,
+      "p": 0.3451,
       "quota_giusta": 2.9,
       "quota_book": null,
       "valore": null
@@ -3103,7 +893,7 @@
     "Handicap casa +2": [
      {
       "esito": "1",
-      "p": 0.655,
+      "p": 0.6549,
       "quota_giusta": 1.53,
       "quota_book": null,
       "valore": null
@@ -3117,7 +907,7 @@
      },
      {
       "esito": "2",
-      "p": 0.1612,
+      "p": 0.1613,
       "quota_giusta": 6.2,
       "quota_book": null,
       "valore": null
@@ -3133,14 +923,14 @@
      },
      {
       "esito": "0-1",
-      "p": 0.1121,
-      "quota_giusta": 8.92,
+      "p": 0.112,
+      "quota_giusta": 8.93,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "0-2",
-      "p": 0.1112,
+      "p": 0.1111,
       "quota_giusta": 9.0,
       "quota_book": null,
       "valore": null
@@ -3154,8 +944,8 @@
      },
      {
       "esito": "0-0",
-      "p": 0.0773,
-      "quota_giusta": 12.94,
+      "p": 0.0772,
+      "quota_giusta": 12.95,
       "quota_book": null,
       "valore": null
      },
@@ -3169,28 +959,28 @@
      {
       "esito": "1-3",
       "p": 0.0594,
-      "quota_giusta": 16.83,
+      "quota_giusta": 16.82,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "1-0",
-      "p": 0.0491,
-      "quota_giusta": 20.38,
+      "p": 0.049,
+      "quota_giusta": 20.4,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "2-1",
-      "p": 0.0474,
-      "quota_giusta": 21.08,
+      "p": 0.0475,
+      "quota_giusta": 21.07,
       "quota_book": null,
       "valore": null
      },
      {
       "esito": "2-2",
       "p": 0.0432,
-      "quota_giusta": 23.17,
+      "quota_giusta": 23.16,
       "quota_book": null,
       "valore": null
      }
@@ -3247,11 +1037,10 @@
      "luogo_gf": 1.7,
      "luogo_gs": 1.0,
      "pos_attacco": 3,
-     "pos_difesa": 5,
+     "pos_difesa": 7,
      "squadre": 20,
      "forza": [
       "Attacco tra i migliori del campionato (3° su 20, 2,3 gol a partita)",
-      "Difesa tra le più solide (5° su 20, 1,2 gol subiti a partita)",
       "In gran forma: 12 punti nelle ultime 5 (VPVVV)"
      ],
      "debole": []
@@ -3520,13 +1309,13 @@
    {
     "versione": "Semplice + modello bayesiano (solo Serie A)",
     "variabili": 8,
-    "errore_serie_a": 0.9765,
+    "errore_serie_a": 0.9769,
     "errore_chiusura_serie_a": 0.9742,
-    "errore_modello_su_chiusura_serie_a": 0.9765,
-    "clv_serie_a": -0.0333,
-    "resa_serie_a": 0.0758,
-    "giocate_serie_a": 1084,
-    "kelly_serie_a": 197.58
+    "errore_modello_su_chiusura_serie_a": 0.9769,
+    "clv_serie_a": -0.0339,
+    "resa_serie_a": 0.0691,
+    "giocate_serie_a": 1088,
+    "kelly_serie_a": 172.74
    }
   ],
   "copertura_formazioni": {
@@ -9505,18 +7294,58 @@
  },
  "storico": {
   "riepilogo": {
-   "partite": 74,
-   "esito_azzeccato": 0.689,
-   "log_loss_modello": 0.8546,
-   "log_loss_bookmaker": 0.8639,
-   "log_loss_modello_stesse": 0.8659,
-   "over25_azzeccato": 0.595,
+   "partite": 78,
+   "esito_azzeccato": 0.679,
+   "log_loss_modello": 0.8575,
+   "log_loss_bookmaker": 0.8656,
+   "log_loss_modello_stesse": 0.8683,
+   "over25_azzeccato": 0.59,
    "giocate_valore": 8,
    "giocate_vinte": 0,
    "profitto_unita": -8.0,
    "roi": -1.0
   },
   "ultime": [
+   {
+    "data": "2026-11-29",
+    "casa": "Udinese",
+    "trasf": "Fiorentina",
+    "risultato": "1-0",
+    "esito": "1",
+    "previsto": "2",
+    "p_esito": 0.282,
+    "pick": ""
+   },
+   {
+    "data": "2026-11-29",
+    "casa": "Sassuolo",
+    "trasf": "Napoli",
+    "risultato": "0-0",
+    "esito": "X",
+    "previsto": "2",
+    "p_esito": 0.231,
+    "pick": ""
+   },
+   {
+    "data": "2026-11-29",
+    "casa": "Roma",
+    "trasf": "Monza",
+    "risultato": "4-0",
+    "esito": "1",
+    "previsto": "1",
+    "p_esito": 0.822,
+    "pick": ""
+   },
+   {
+    "data": "2026-11-29",
+    "casa": "Como",
+    "trasf": "Juventus",
+    "risultato": "3-0",
+    "esito": "1",
+    "previsto": "1",
+    "p_esito": 0.491,
+    "pick": ""
+   },
    {
     "data": "2026-11-28",
     "casa": "Torino",
@@ -9569,6 +7398,36 @@
    },
    {
     "data": "2026-11-22",
+    "casa": "Juventus",
+    "trasf": "Venezia",
+    "risultato": "4-0",
+    "esito": "1",
+    "previsto": "1",
+    "p_esito": 0.724,
+    "pick": ""
+   },
+   {
+    "data": "2026-11-22",
+    "casa": "Atalanta",
+    "trasf": "Inter",
+    "risultato": "4-4",
+    "esito": "X",
+    "previsto": "2",
+    "p_esito": 0.22,
+    "pick": ""
+   },
+   {
+    "data": "2026-11-22",
+    "casa": "Bologna",
+    "trasf": "Udinese",
+    "risultato": "1-1",
+    "esito": "X",
+    "previsto": "1",
+    "p_esito": 0.259,
+    "pick": ""
+   },
+   {
+    "data": "2026-11-22",
     "casa": "Sassuolo",
     "trasf": "Genoa",
     "risultato": "0-2",
@@ -9585,36 +7444,6 @@
     "esito": "1",
     "previsto": "1",
     "p_esito": 0.62,
-    "pick": ""
-   },
-   {
-    "data": "2026-11-22",
-    "casa": "Juventus",
-    "trasf": "Venezia",
-    "risultato": "4-0",
-    "esito": "1",
-    "previsto": "1",
-    "p_esito": 0.724,
-    "pick": ""
-   },
-   {
-    "data": "2026-11-22",
-    "casa": "Bologna",
-    "trasf": "Udinese",
-    "risultato": "1-1",
-    "esito": "X",
-    "previsto": "1",
-    "p_esito": 0.259,
-    "pick": ""
-   },
-   {
-    "data": "2026-11-22",
-    "casa": "Atalanta",
-    "trasf": "Inter",
-    "risultato": "4-4",
-    "esito": "X",
-    "previsto": "2",
-    "p_esito": 0.22,
     "pick": ""
    },
    {
@@ -9689,22 +7518,22 @@
    },
    {
     "data": "2026-11-08",
-    "casa": "Monza",
-    "trasf": "Atalanta",
-    "risultato": "0-1",
-    "esito": "2",
-    "previsto": "2",
-    "p_esito": 0.46,
-    "pick": ""
-   },
-   {
-    "data": "2026-11-08",
     "casa": "Napoli",
     "trasf": "Lazio",
     "risultato": "1-1",
     "esito": "X",
     "previsto": "1",
     "p_esito": 0.284,
+    "pick": ""
+   },
+   {
+    "data": "2026-11-08",
+    "casa": "Monza",
+    "trasf": "Atalanta",
+    "risultato": "0-1",
+    "esito": "2",
+    "previsto": "2",
+    "p_esito": 0.46,
     "pick": ""
    },
    {
@@ -9829,6 +7658,16 @@
    },
    {
     "data": "2026-10-31",
+    "casa": "Bologna",
+    "trasf": "Monza",
+    "risultato": "2-1",
+    "esito": "1",
+    "previsto": "1",
+    "p_esito": 0.573,
+    "pick": ""
+   },
+   {
+    "data": "2026-10-31",
     "casa": "Udinese",
     "trasf": "Roma",
     "risultato": "2-5",
@@ -9848,26 +7687,6 @@
     "pick": ""
    },
    {
-    "data": "2026-10-31",
-    "casa": "Bologna",
-    "trasf": "Monza",
-    "risultato": "2-1",
-    "esito": "1",
-    "previsto": "1",
-    "p_esito": 0.573,
-    "pick": ""
-   },
-   {
-    "data": "2026-10-29",
-    "casa": "Fiorentina",
-    "trasf": "Atalanta",
-    "risultato": "2-2",
-    "esito": "X",
-    "previsto": "1",
-    "p_esito": 0.291,
-    "pick": ""
-   },
-   {
     "data": "2026-10-29",
     "casa": "Frosinone",
     "trasf": "Lecce",
@@ -9878,43 +7697,13 @@
     "pick": ""
    },
    {
-    "data": "2026-10-28",
-    "casa": "Venezia",
-    "trasf": "Inter",
-    "risultato": "0-2",
-    "esito": "2",
-    "previsto": "2",
-    "p_esito": 0.743,
-    "pick": ""
-   },
-   {
-    "data": "2026-10-28",
-    "casa": "Monza",
-    "trasf": "Napoli",
-    "risultato": "1-4",
-    "esito": "2",
-    "previsto": "2",
-    "p_esito": 0.565,
-    "pick": ""
-   },
-   {
-    "data": "2026-10-28",
-    "casa": "Milan",
-    "trasf": "Bologna",
-    "risultato": "2-4",
-    "esito": "2",
+    "data": "2026-10-29",
+    "casa": "Fiorentina",
+    "trasf": "Atalanta",
+    "risultato": "2-2",
+    "esito": "X",
     "previsto": "1",
-    "p_esito": 0.156,
-    "pick": ""
-   },
-   {
-    "data": "2026-10-28",
-    "casa": "Genoa",
-    "trasf": "Juventus",
-    "risultato": "2-0",
-    "esito": "1",
-    "previsto": "2",
-    "p_esito": 0.154,
+    "p_esito": 0.291,
     "pick": ""
    }
   ],
@@ -9971,8 +7760,8 @@
       "mercato": "Goal/No Goal",
       "giocata": "Goal",
       "p": 0.565,
-      "risultato": null,
-      "ok": null
+      "risultato": "3-0",
+      "ok": false
      },
      {
       "data": "2026-11-29",
@@ -9981,8 +7770,8 @@
       "mercato": "1X2",
       "giocata": "1",
       "p": 0.822,
-      "risultato": null,
-      "ok": null
+      "risultato": "4-0",
+      "ok": true
      },
      {
       "data": "2026-11-29",
@@ -9991,8 +7780,8 @@
       "mercato": "Under/Over",
       "giocata": "Over 2.5",
       "p": 0.621,
-      "risultato": null,
-      "ok": null
+      "risultato": "0-0",
+      "ok": false
      },
      {
       "data": "2026-11-29",
@@ -10001,8 +7790,8 @@
       "mercato": "Goal/No Goal",
       "giocata": "Goal",
       "p": 0.593,
-      "risultato": null,
-      "ok": null
+      "risultato": "1-0",
+      "ok": false
      },
      {
       "data": "2026-11-30",
@@ -10020,19 +7809,19 @@
       "trasf": "Atalanta",
       "mercato": "Under/Over",
       "giocata": "Over 2.5",
-      "p": 0.609,
+      "p": 0.61,
       "risultato": null,
       "ok": null
      }
     ],
-    "giocate": 4,
-    "azzeccate": 4,
-    "percentuale": 1.0,
+    "giocate": 8,
+    "azzeccate": 5,
+    "percentuale": 0.625,
     "budget": {
      "inizio": 105.44,
-     "fine": 107.94,
-     "giocate": 3,
-     "stimate": 3
+     "fine": 104.97,
+     "giocate": 7,
+     "stimate": 2
     }
    },
    {
@@ -10618,7 +8407,7 @@
   ],
   "budget_simulato": {
    "partenza": 100.0,
-   "attuale": 107.94
+   "attuale": 104.97
   },
   "giocate": {
    "riepilogo": {
@@ -10700,7 +8489,7 @@
   },
   "alternative": [],
   "date": [
-   "2026-11-29",
+   "2026-11-30",
    "2026-11-30"
   ],
   "regola": "quota almeno 1,70, mercati 1X2, valore almeno -3%"
