@@ -7,3 +7,4 @@ giornata,stagione,data,ora,partita,casa,trasf,mercato,esito,p,quota,quota_giusta
 2026-47W,2627,2026-11-23,20:45,Monza - Fiorentina,Monza,Fiorentina,1X2,X,0.2646,3.8,3.78,2026-11-20 15:21,"quota almeno 1,70, mercati 1X2, valore almeno -3%",2026-11-23 20:45
 2026-48W,2627,2026-11-30,20:45,Cagliari - Milan,Cagliari,Milan,1X2,2,0.5966,1.7,1.68,2026-11-27 16:03,"quota almeno 1,70, mercati 1X2 + Under/Over, valore almeno +0%",2026-11-30 20:45
 2026-49W,2627,2026-12-07,18:30,Venezia - Sassuolo,Venezia,Sassuolo,1X2,X,0.2981,3.4,3.35,2026-12-05 15:39,"quota almeno 1,70, mercati 1X2, valore almeno -3%",2026-12-07 18:30
+2026-50W,2627,2026-12-12,15:00,Cagliari - Venezia,Cagliari,Venezia,1X2,2,0.3574,2.8,2.8,2026-12-11 23:25,"quota almeno 1,70, mercati 1X2, valore almeno -3%",2026-12-12 15:00
