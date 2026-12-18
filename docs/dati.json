@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17 12:55",
+ "aggiornato": "2026-12-18 12:34",
  "stagione": "2026/27",
  "note": [
   "Expected goals (Understat) non disponibili in questo aggiornamento: modello un po' meno preciso."
@@ -5667,13 +5667,13 @@
    {
     "versione": "Semplice + modello bayesiano (solo Serie A)",
     "variabili": 8,
-    "errore_serie_a": 0.9767,
+    "errore_serie_a": 0.9766,
     "errore_chiusura_serie_a": 0.9742,
-    "errore_modello_su_chiusura_serie_a": 0.9767,
-    "clv_serie_a": -0.0347,
-    "resa_serie_a": 0.0629,
-    "giocate_serie_a": 1108,
-    "kelly_serie_a": 190.5
+    "errore_modello_su_chiusura_serie_a": 0.9766,
+    "clv_serie_a": -0.0339,
+    "resa_serie_a": 0.0817,
+    "giocate_serie_a": 1087,
+    "kelly_serie_a": 194.85
    }
   ],
   "copertura_formazioni": {
